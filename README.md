@@ -23,8 +23,8 @@ A jewellery shop website for **Shree Jewellers, Jaipur**, built with **React + V
 Clone the repository:
 
 ```bash
-git clone https://github.com/Anshii28/jewels-live.git
-cd jewels-live
+git clone https://github.com/Anshii28/jewels_live.git
+cd jewels_live
 ```
 
 Install dependencies:
